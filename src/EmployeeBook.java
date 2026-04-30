@@ -114,11 +114,11 @@ public class EmployeeBook {
     }
 
     public boolean hasEmployee(Employee employee) {
+        if (employee == null) {
+            return false;
+        }
         for (Employee e : employees) {
-            if(e == null || employee == null) {
-                return false;
-            }
-            if (e.equals(employee)) {
+            if (e != null && e.equals(employee)) {
                 return true;
             }
         }
